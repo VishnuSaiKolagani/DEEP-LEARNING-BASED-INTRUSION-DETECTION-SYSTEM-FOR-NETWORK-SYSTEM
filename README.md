@@ -30,9 +30,9 @@ A user-friendly dashboard built with Streamlit provides live packet analysis, th
 - NSL-KDD Dataset
 
 ---
+## 📂 Project Structure
 
-📂 Project Structure
-
+```text
 dl_idsproject/
 │
 ├── dashboard/
@@ -51,6 +51,9 @@ dl_idsproject/
 │
 ├── requirements.txt
 └── README.md
+```
+
+
 
 ---
 
