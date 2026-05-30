@@ -21,11 +21,15 @@ def load_label_encoder():
 @st.cache_data
 def load_dataset():
     data = pd.read_csv("dataset/KDDTrain+.txt", header=None)
-    X = data.iloc[:, :-1]
-    for col in X.select_dtypes(include=["object"]).columns:
+
+    X = data.iloc[:, :-1].copy()
+
+    for col in X.select_dtypes(include=["object", "string"]).columns:
         le = LabelEncoder()
-        X[col] = le.fit_transform(X[col])
-    data.iloc[:, :-1] = X
+        X[col] = le.fit_transform(X[col].astype(str))
+
+    data = pd.concat([X, data.iloc[:, -1]], axis=1)
+
     return data
 
 model = load_ids_model()
