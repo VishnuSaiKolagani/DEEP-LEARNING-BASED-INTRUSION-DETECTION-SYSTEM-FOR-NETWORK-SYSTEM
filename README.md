@@ -115,7 +115,7 @@ pip install -r requirements.txt
 
 ▶️ Running the Application
 
-Launch the Streamlit dashboard:
+Launch the Streamlit dashboard:https://deep-learning-based-intrusion-detection-system-for-network-sys.streamlit.app/
 
 streamlit run dashboard/app.py
 
